@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Body_index{
+    background-image: url(../img/home.jpg);
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-bottom: 0%;
+}
+
+li{
+    list-style: none;
+    margin: 20px 20px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-family: "Open Sans";
+}
+
+h1{
+    margin-top: 320px;
+    margin-bottom: 80px;
+    font-size: 75px;
+    background-color: rgba(255, 2555, 255, 0.4);
+    font-family: "Raleway";
+}
+
+h2{
+    margin-top: 150px;
+    font-size: 40px;
+    font-weight: normal;
+    font-family: "Work Sans";
+    margin-left: 10px;
+}
+
+.Body_about{
+    background-image: url(../img/about.jpg);
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-bottom: 0%;
+}
+
+.Sub-subtitulo_about{
+    margin-top: 20px;
+    font-family: "Open Sans";
+    color: rgb(0, 128, 128);
+    margin-left: 10px;
+    font-weight: normal;
+    background-color: rgba(255, 2555, 255, 0.4);
+    font-size: 30px;
+    margin-top: 50px;
+}
+
+.Texto_about{
+    margin-top: 20px;
+    font-family: "Open Sans";
+    color: rgb(0, 128, 128);
+    margin-left: 10px;
+    background-color: rgba(255, 2555, 255, 0.4);
+    font-size: 16px;
+}
+
+.Texto_about_margen{
+    margin-top: 20px;
+    font-family: "Open Sans";
+    color: rgb(0, 128, 128);
+    margin-left: 10px;
+    background-color: rgba(255, 2555, 255, 0.4);
+    font-size: 16px;
+    margin-bottom: 110px;
+}
+
+.Titulo_music{
+    margin-top: 150px;
+    font-size: 60px;
+    font-weight: normal;
+    font-family: "Work Sans";
+    margin-left: 10px;
+}
+
+.Sub-subtitulo_music{
+    font-family: "Open Sans";
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.Listas_music{
+    margin-top: 20px;
+    font-family: "Open Sans";
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+.Video_music{
+    width: 900px;
+    height: 500px;
+}
+
+.Titulo_contact{
+    margin-top: 150px;
+    font-size: 60px;
+    font-weight: normal;
+    font-family: "Work Sans";
+    margin-left: 10px;
+}
+
+.Sub-subtitulo_contact{
+    font-family: "Open Sans";
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.Texto_contact{
+    font-family: "Open Sans";
+    color: rgb(0, 128, 128);
+    margin-left: 10px;
+    font-weight: normal;
+    background-color: rgba(255, 2555, 255, 0.4);
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+p{
+    margin-top: 20px;
+    font-family: "Open Sans";
+    margin-left: 30px;
+    font-size: 16px;
+}
+
